@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - John Doe</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <button class="export-btn" onclick="generatePDF()">Export PDF</button>
+
+  <div class="resume">
+    <header>
+      <h1>John Doe</h1>
+      <h2>Senior Software Engineer</h2>
+      <div class="contact">
+        <a href="https://maps.google.com/?q=Bengaluru, IN" target="_blank">
+          <i class="fa-solid fa-location-dot"></i> Bengaluru, IN
+        </a> | 
+        <a href="mailto:john@example.com">
+          <i class="fa-solid fa-envelope"></i> john@example.com
+        </a> | 
+        <a href="tel:+919876543210">
+          <i class="fa-solid fa-phone"></i> +91 98765 43210
+        </a> <br>
+        <a href="https://johndoe.dev" target="_blank">
+          <i class="fa-solid fa-globe"></i> johndoe.dev
+        </a> | 
+        <a href="https://linkedin.com/in/johndoe" target="_blank">
+          <i class="fa-brands fa-linkedin"></i> linkedin.com/in/johndoe
+        </a> | 
+        <a href="https://github.com/johndoe" target="_blank">
+          <i class="fa-brands fa-github"></i> github.com/johndoe
+        </a>
+      </div>
+    </header>
+
+    <!-- Professional Summary -->
+    <section class="section">
+      <h3>Professional Summary</h3>
+      <p>Full-stack engineer (7+ yrs) building and scaling modern web platforms. Deep in Laravel, React, Node.js, and AWS with strong focus on performance, clean architecture, and DX. Led cross-functional projects and mentored teams to deliver high-impact features.</p>
+    </section>
+
+    <!-- Core Competencies -->
+    <section class="section">
+      <h3>Core Competencies</h3>
+      <div class="core-list">
+        <div>• Full-Stack Web Development</div>
+        <div>• Cloud Infra (AWS, Docker, K8s)</div>
+        <div>• System Design & Architecture</div>
+        <div>• Database Optimization</div>
+        <div>• API Dev (REST/GraphQL/gRPC)</div>
+        <div>• Observability & Performance</div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section">
+      <h3>Skills</h3>
+      <table class="skills-table">
+        <tr><td>LANGUAGES</td><td>– PHP 8, TypeScript, JavaScript, Python</td></tr>
+        <tr><td>FRAMEWORKS</td><td>– Laravel, NestJS, Express, React, Next.js</td></tr>
+        <tr><td>DATABASES</td><td>– MySQL, PostgreSQL, MongoDB, Redis</td></tr>
+        <tr><td>CLOUD & DEVOPS</td><td>– AWS (EC2/S3/RDS/Lambda), Docker, Kubernetes, Terraform</td></tr>
+      </table>
+    </section>
+
+    <!-- Experience -->
+    <section class="section">
+      <h3>Experience</h3>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="left">2023 – Present</div>
+          <div class="middle">Senior Software Engineer | Google</div>
+          <div class="right">Bengaluru, IN</div>
+        </div>
+        <div class="entry-sub">
+          <div>Tech Giant | Full-Time</div>
+        </div>
+        <ul>
+          <li>Refactored reporting pipeline; BigQuery cost ↓31% via partitioning/clustering.</li>
+          <li>Wrote ADRs for event-driven architecture; mentored 5 engineers.</li>
+        </ul>
+        <div class="keywords">Keywords: BigQuery, Event-Driven, Mentorship, Cost Optimization</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="left">2021 – 2023</div>
+          <div class="middle">Software Engineer II | Microsoft</div>
+          <div class="right">Hyderabad, IN</div>
+        </div>
+        <div class="entry-sub">
+          <div>Product Company | Full-Time</div>
+        </div>
+        <ul>
+          <li>Multi-region API gateway (Azure Front Door + APIM), p95 latency ↓42%.</li>
+          <li>Introduced OpenAPI schema checks and contract tests in CI.</li>
+        </ul>
+        <div class="keywords">Keywords: Azure, API Gateway, OpenAPI, CI/CD</div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section">
+      <h3>Education</h3>
+      <div class="entry">
+        <div class="edu-grid">
+          <div class="edu-left">
+            <div>2018–2020</div>
+            <div class="sub-left">Full-Time</div>
+            <div class="sub-left">Mumbai</div>
+            <div class="sub-left">Grade: CGPA: 9.1/10</div>
+          </div>
+          <div class="edu-middle">
+            <div class="edu-title">M.Tech, Software Engineering – IIT Bombay</div>
+            <div class="edu-sub">Advanced Software Engineering</div>
+            <div class="edu-sub">Specialized in architecture, microservices, and system design</div>
+            <div class="edu-sub">Skills: Microservices, System Design, DevOps</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="edu-grid">
+          <div class="edu-left">
+            <div>2014–2018</div>
+            <div class="sub-left">Full-Time</div>
+            <div class="sub-left">New Delhi</div>
+            <div class="sub-left">Grade: CGPA: 8.9/10</div>
+          </div>
+          <div class="edu-middle">
+            <div class="edu-title">B.Tech, Computer Science – IIT Delhi</div>
+            <div class="edu-sub">Major in Computer Science</div>
+            <div class="edu-sub">Focus on algorithms, operating systems, and distributed systems</div>
+            <div class="edu-sub">Skills: Java, DSA, Operating Systems</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section">
+      <h3>Projects</h3>
+      <div class="entry">
+        <div class="entry-header">
+          <div class="left">2023</div>
+          <div class="middle"><span class="edu-title">Resume Builder (<a href="#">GitHub</a>)</span></div>
+          <div class="right"></div>
+        </div>
+        <div class="entry-sub">
+          <div>Web Application | Laravel, React, JSON Templates, PDF Export</div>
+        </div>
+        <ul>
+          <li>Template-driven generation logic with JSON schema.</li>
+          <li>BrowserShot integration for high-quality PDF export.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
